@@ -2,6 +2,14 @@
 
 本文件按 [Keep a Changelog](https://keepachangelog.com/zh-CN/) 的格式记录变更。
 
+## [1.1.0] - 2026-12-18
+
+### Changed
+
+- 仓库与技能更名为 **k12-parent-kit**（K12 Parent Kit）——更易被 GitHub 检索（k12 / parent / kit）；旧链接自动重定向
+- README 图文化：顶部横幅 `assets/banner.svg`、五场景图 `assets/five-scenes.svg`、工作流图 `assets/flow.svg`
+- `SKILL.md` frontmatter `name` 同步改为 `k12-parent-kit`
+
 ## [1.0.0] - 2026-12-18
 
 ### Added

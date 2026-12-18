@@ -1,7 +1,9 @@
-# 家长协同 · K-12 家校沟通与家庭教育五件事
+![家长协同 · K12 Parent Kit](assets/banner.svg)
 
-> 给**家长**和**老师**的 K-12 家长协同技能包：把家长群沟通、成长报告、家长会发言、学习计划、亲子活动，做成五件**今天就能用上**的事。
-> 一套给 AI 智能体用的规范（Agent Skill）：装进 Claude Code / WorkBuddy / Qoder / Codex 等任意支持 `SKILL.md` 的智能体，说一句话就触发。
+# 家长协同 · K12 Parent Kit（K-12 家校沟通与家庭教育五件事）
+
+> 给**家长**和**老师**的 K-12 家长协同技能包（K12 Parent Kit / Agent Skill）：把**家长群沟通、成长报告、家长会发言、学习计划、亲子活动**，做成五件**今天就能用上**的事。
+> 装进 Claude Code / WorkBuddy / Qoder / Codex 等任意支持 `SKILL.md` 的智能体，说一句话就触发。
 
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-2E5FA3)](SKILL.md)
@@ -25,9 +27,15 @@
 | **学习计划** | "给孩子排个计划，总完不成" | 能活过第 3 天的一页计划（五级 + ABC 三档 + 断签只补 C） |
 | **亲子活动** | "周末半天带三年级孩子干嘛" | 3 个方案（10 分钟 / 半天 / 可重复）+ 准备清单 + 别做什么 |
 
+![五件事，一张图看懂：你说一句，它给你成品](assets/five-scenes.svg)
+
 还自带一个话术自检脚本 `scripts/check_words.py`：说出口前跑一遍，检出 15 类"一说就炸"的话，每条给出替换句。
 
 ---
+
+## 它怎么工作
+
+![它怎么工作：你说一句 → 一份能直接用的成品](assets/flow.svg)
 
 ## 设计原则（为什么它不一样）
 
@@ -44,11 +52,11 @@
 ### 方式一：装进你的智能体的技能目录（推荐）
 
 ```bash
-git clone https://github.com/mozunking/jiazhang-xietong.git
+git clone https://github.com/mozunking/k12-parent-kit.git
 # 选一个你的智能体正在用的技能目录：
-cp -r jiazhang-xietong ~/.workbuddy/skills/     # WorkBuddy
-cp -r jiazhang-xietong ~/.claude/skills/        # Claude Code
-cp -r jiazhang-xietong ~/.qoder/skills/         # Qoder
+cp -r k12-parent-kit ~/.workbuddy/skills/      # WorkBuddy
+cp -r k12-parent-kit ~/.claude/skills/         # Claude Code
+cp -r k12-parent-kit ~/.qoder/skills/          # Qoder
 # 别的智能体：把整个目录放进它的 skills 目录即可
 ```
 
@@ -87,6 +95,7 @@ python3 scripts/check_words.py --selftest   # 自检 17 条断言
 | [`references/06-学段适配与红线.md`](references/06-学段适配与红线.md) | 小学低年级到高中四学段适配表 + 心理危机转介口径 + 红线 |
 | [`examples/`](examples/) | 两份完整成品示例：家长群回复、成长报告 |
 | [`scripts/check_words.py`](scripts/check_words.py) | 话术自检脚本（零依赖，Python 3.8+） |
+| [`assets/`](assets/) | 三张示意图（横幅 / 五场景 / 工作流），README 内嵌 |
 
 ---
 
