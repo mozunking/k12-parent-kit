@@ -1,0 +1,28 @@
+# 个人数据——绝不要提交
+data/
+*.personal.*
+我的*.md
+*成长报告*.html
+!examples/示例-成长报告.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# 临时
+*.log
+*.bak
+dist/
+*.zip
+*.tar.gz
+.prepublish/
